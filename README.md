@@ -2,31 +2,23 @@
 
 <img src="./Manga%20Girl%20Overlooking%20the%20City.png" width="100%" alt="Manga Banner" />
 
-<br/>
-
 # ALFIYAN
 
-**FULL-STACK WEB DEVELOPER**
+**Full-Stack Web Developer**
 
-Building ideas into digital experiences.
-
-[GitHub](https://github.com/zyandesu) · Indonesia
+Indonesia · [GitHub](https://github.com/zyandesu)
 
 </div>
 
 ---
 
-### ABOUT
+### About
 
-Informatics Engineering student focused on building modern web applications and practical digital solutions.
+Informatics Engineering student focused on full-stack web development, backend engineering, and web application security.
 
-Interested in full-stack development, backend engineering, and web application security.
+Interested in building functional and user-oriented digital solutions.
 
-Currently exploring better ways to build, design, and deploy software.
-
----
-
-### TECHNOLOGIES
+### Technologies
 
 **Frontend**
 
@@ -47,7 +39,7 @@ Currently exploring better ways to build, design, and deploy software.
 ![Supabase](https://img.shields.io/badge/Supabase-181818?style=flat-square&logo=supabase&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-181818?style=flat-square&logo=mysql&logoColor=white)
 
-**Tools & Infrastructure**
+**Tools**
 
 ![Git](https://img.shields.io/badge/Git-181818?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-181818?style=flat-square&logo=docker&logoColor=white)
@@ -56,22 +48,10 @@ Currently exploring better ways to build, design, and deploy software.
 
 ---
 
-### CONTRIBUTION ACTIVITY
+### GitHub Activity
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/zyandesu/zyandesu/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake" />
-
-</div>
-
----
-
-<div align="center">
-
-静かに学び、確実に成長する。
-
-*Learn quietly. Build consistently.*
-
-<sub>© 2026 · Alfiyan</sub>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=zyandesu&bg_color=00000000&color=888888&line=888888&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph" />
 
 </div>
