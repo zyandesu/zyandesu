@@ -50,8 +50,9 @@ Interested in building functional and user-oriented digital solutions.
 
 ### GitHub Activity
 
+
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=zyandesu&bg_color=00000000&color=888888&line=888888&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=zyandesu&bg_color=00000000&color=888888&line=888888&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph" />
 
 </div>
