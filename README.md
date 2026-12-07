@@ -47,7 +47,7 @@ Currently exploring better ways to build, design, and deploy software.
 ![Supabase](https://img.shields.io/badge/Supabase-181818?style=flat-square&logo=supabase&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-181818?style=flat-square&logo=mysql&logoColor=white)
 
-**Tools**
+**Tools & Infrastructure**
 
 ![Git](https://img.shields.io/badge/Git-181818?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-181818?style=flat-square&logo=docker&logoColor=white)
@@ -56,33 +56,13 @@ Currently exploring better ways to build, design, and deploy software.
 
 ---
 
-### SELECTED WORKS
+### CONTRIBUTION ACTIVITY
 
-**01 — WedPay**
+<div align="center">
 
-Wedding booking and payment management platform.
+<img src="https://raw.githubusercontent.com/zyandesu/zyandesu/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake" />
 
-**02 — Yanshoe**
-
-E-commerce application with authentication and CMS.
-
-**03 — Freya AI Image**
-
-Image processing application built with Svelte, Express, and Sharp.
-
-**04 — Game Library**
-
-Game library management system with Laravel, MySQL, and Docker.
-
-**05 — KitsuVibe**
-
-Web application built with React and Vite.
-
----
-
-### CURRENTLY EXPLORING
-
-Full-stack development · Backend architecture · Web security · Cloud infrastructure
+</div>
 
 ---
 
